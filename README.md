@@ -68,14 +68,6 @@ Analyse de l'emploi des jeunes en Côte d'Ivoire dans le cadre d'un hackathon in
 
 ---
 
-### 📈 Stats GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=samuelntcho476-rgb&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelntcho476-rgb&layout=compact&hide_border=true" />
-</p>
-
----
 
 ### 📫 Me contacter
 
